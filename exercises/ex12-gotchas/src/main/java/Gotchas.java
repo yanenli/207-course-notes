@@ -45,10 +45,12 @@ public class Gotchas {
     //       nothing is shared with `grid`.
     int[][] copy = new int[grid.length][];
     for(int i = 0; i < grid.length; i++){
+      copy[i] = new int[grid[i].length];
       for (int j = 0; j < grid[i].length; j++){
         copy[i][j] = grid[i][j];
       }
     }
+    return copy;
   }
 
   /**
